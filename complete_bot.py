@@ -7,6 +7,8 @@ import json
 import os
 import random
 import re
+from keep_alive import keep_alive
+keep_alive()
 
 # ===================== CONFIG =====================
 TOKEN = os.getenv("DISCORD_TOKEN")
